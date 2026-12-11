@@ -32,7 +32,7 @@ This repository contains my daily practice, solutions, concepts learned, complex
 | Topic                 | Problems Solved |
 | --------------------- | --------------: |
 | Java Basics           |               0 |
-| Arrays                |               40 |
+| Arrays                |               41 |
 | Strings               |               5 |
 | Hashing               |               12 |
 | Two Pointers          |               7 |
@@ -50,12 +50,12 @@ This repository contains my daily practice, solutions, concepts learned, complex
 
 # 📊 Overall Progress
 
-**Problems Solved:** 72
+**Problems Solved:** 74
 
-**Days Completed:** 72
+**Days Completed:** 74
 
-**Current Streak:** 72 days
+**Current Streak:** 74 days
 
-**Medium Problems:** 52
+**Medium Problems:** 53
 
 **Hard Problems:** 3
