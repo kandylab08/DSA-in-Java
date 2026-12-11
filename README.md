@@ -50,12 +50,12 @@ This repository contains my daily practice, solutions, concepts learned, complex
 
 # 📊 Overall Progress
 
-**Problems Solved:** 74
+**Problems Solved:** 75
 
-**Days Completed:** 74
+**Days Completed:** 75
 
-**Current Streak:** 74 days
+**Current Streak:** 75 days
 
-**Medium Problems:** 53
+**Medium Problems:** 54
 
 **Hard Problems:** 3
